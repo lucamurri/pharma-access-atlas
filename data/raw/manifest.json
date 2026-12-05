@@ -1,12 +1,12 @@
 {
   "cms/selected_drugs_mfp.csv": {
-    "sha256": "452f486768381aea72904d124ff05cc674fb57d1db5ad440b9d98967dd3c13ff",
-    "retrieved_date": "2026-11-03",
-    "source_url": "https://www.cms.gov/files/zip/cms-negotiation-program-selected-drug-list-maximum-fair-price-data-file-20261102.zip"
+    "sha256": "c96bab176eca1c9bda2f66ff71b5d803719413b5dab70583e1cccf6476728431",
+    "retrieved_date": "2026-12-05",
+    "source_url": "https://www.cms.gov/files/zip/selected-drug-list-mfp-data-file.zip"
   },
   "ema/medicines_subset.json": {
-    "sha256": "cb79d19c8990bc6ff0533756dbae6ffb11b22854d0a86a5df19492c44d0f8529",
-    "retrieved_date": "2026-11-04",
+    "sha256": "6f45330f809577a18515632989cc591c4d304f559aff22752aeb83db090359ec",
+    "retrieved_date": "2026-12-05",
     "source_url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json"
   },
   "fda/BLA761062.json": {
@@ -825,8 +825,8 @@
     "source_url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA216718%22&limit=1"
   },
   "fda/NDA216834.json": {
-    "sha256": "281f293d0be29d0f969bf1295ac50205923075a6a2661d23d4f684d4605b075d",
-    "retrieved_date": "2026-11-03",
+    "sha256": "ad02c36e302810650ebedf811ffe0601dd5b5a68f106348160ecb0c254ea2a85",
+    "retrieved_date": "2026-12-05",
     "source_url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA216834%22&limit=1"
   },
   "fda/NDA216873.json": {
@@ -985,8 +985,8 @@
     "source_url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA219685%22&limit=1"
   },
   "france/has_opinions.json": {
-    "sha256": "c538282941aa4b21b5a23e43e39d705766dbd6feae81029680b7bb4c1fe56e92",
-    "retrieved_date": "2026-11-03",
+    "sha256": "e1da0b6bc1ab3c630c249c67ec40ad8cd2e068ba691d3e5415a89ca4a88defb4",
+    "retrieved_date": "2026-12-05",
     "source_url": "https://base-donnees-publique.medicaments.gouv.fr/download/file/"
   }
 }

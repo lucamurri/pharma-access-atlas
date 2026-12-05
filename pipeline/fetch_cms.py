@@ -22,7 +22,9 @@ from common import CACHE, http_get, save_raw
 
 PAGE = ("https://www.cms.gov/initiatives/medicare-prescription-drug-affordability/overview/"
         "medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices")
-LINK_PATTERN = re.compile(r'href="([^"]*maximum-fair-price-data-file[^"]*\.zip)"', re.I)
+# CMS has renamed the file before ("maximum-fair-price-data-file", then
+# "selected-drug-list-mfp-data-file"), so accept either form.
+LINK_PATTERN = re.compile(r'href="([^"]*(?:maximum-fair-price|mfp)-data-file[^"]*\.zip)"', re.I)
 
 # Columns we keep from the CMS file.
 KEEP = ["IPAY", "Selected Drug Name", "Active Ingredient Name or Active Moiety Name",

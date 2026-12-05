@@ -183,7 +183,12 @@ def cms_fields(drug: dict, cms_rows, cms_url, cms_retrieved) -> dict:
     ipay = int(matches[0]["IPAY"])
     # The initial MFP is the price effective from 1 January of the IPAY year
     # (later rows are inflation adjustments).
-    initial = [r for r in matches if r["MFP Effective Date"] == f"01/01/{ipay}" and r["Single MFP per 30 DES"]]
+    # CMS writes the date both as 01/01/2027 and 1/1/2027, so compare the parts as numbers.
+    def is_jan1(d):
+        parts = d.strip().split("/")
+        return len(parts) == 3 and parts[0].isdigit() and parts[1].isdigit() and \
+            (int(parts[0]), int(parts[1]), parts[2]) == (1, 1, str(ipay))
+    initial = [r for r in matches if is_jan1(r["MFP Effective Date"]) and r["Single MFP per 30 DES"]]
     prices = sorted({to_number(r["Single MFP per 30 DES"]) for r in initial})
     note = (f"CMS group: {matches[0]['Selected Drug Name'].title()}. "
             "From the CMS Selected Drug List and MFP data file linked on this page")

@@ -29,18 +29,18 @@ The site has an overview with time-to-access curves, a filterable drug explorer,
 
 ## Three key findings
 
-*(Data as of 11 November 2026; full analysis on the [Insights](https://lucamurri.github.io/pharma-access-atlas/insights.html) page.)*
+*(Data as of 5 December 2026; full analysis on the [Insights](https://lucamurri.github.io/pharma-access-atlas/insights.html) page.)*
 
 1. **After EU approval, four countries reach four different milestones.** EU approval came a median
    **213 days** after the FDA's. Counting the drugs still waiting (Kaplan–Meier), half of drugs had a French HAS
    opinion within **212 days** of EU approval, a German G-BA decision within **232**, English NICE guidance within
-   **399** and Italian reimbursement within **522**. These are different events: Italy's milestone comes after the
+   **399** and Italian reimbursement within **519**. These are different events: Italy's milestone comes after the
    price is agreed, while Germany reimburses from launch and France and England assess before funding.
-2. **Among drugs assessed against a comparator, most were rated as having no added benefit in Germany.** Of the 116 drugs assessed against an
+2. **Among drugs assessed against a comparator, most were rated as having no added benefit in Germany.** Of the 118 drugs assessed against an
    existing therapy, **72% showed no added benefit** for any patient group. All 69 drugs assessed under the orphan rules
    received a benefit rating.
-3. **Most drugs with no added benefit in Germany received a positive NICE decision.** Of the 63 drugs Germany found had no added benefit and NICE also
-   appraised, **81% received a positive NICE decision**. Germany measures added benefit over a comparator; NICE
+3. **Most drugs with no added benefit in Germany received a positive NICE decision.** Of the 64 drugs Germany found had no added benefit and NICE also
+   appraised, **80% received a positive NICE decision**. Germany measures added benefit over a comparator; NICE
    judges value for money at the price offered.
 
 ## Methodology in brief

@@ -32,5 +32,73 @@
     "zynlonta",
     "zynquista"
   ],
-  "found": []
+  "found": [
+    {
+      "drug_id": "datroway",
+      "brand": "Datroway",
+      "current_status": "not_assessed",
+      "matches": [
+        {
+          "code": "p_4614463",
+          "date": "2026-11-20",
+          "reason": "",
+          "source": "HAS publications",
+          "title": "DATROWAY (datopotamab déruxtécan) - Cancer du sein",
+          "url": "https://www.has-sante.fr/jcms/p_4614463/"
+        }
+      ]
+    },
+    {
+      "drug_id": "nustendi",
+      "brand": "Nustendi",
+      "current_status": "not_assessed",
+      "matches": [
+        {
+          "code": "CT-21759",
+          "date": "14/10/2026",
+          "reason": "Inscription (CT)",
+          "source": "HAS SMR open data",
+          "title": "NUSTENDI 180 mg/10 mg, comprimé pelliculé"
+        },
+        {
+          "code": "p_4587085",
+          "date": "2026-11-06",
+          "reason": "",
+          "source": "HAS publications",
+          "title": "NUSTENDI (acide bempédoïque/ézétimibe) - Dyslipidémie",
+          "url": "https://www.has-sante.fr/jcms/p_4587085/"
+        }
+      ]
+    },
+    {
+      "drug_id": "pyrukynd",
+      "brand": "Pyrukynd",
+      "current_status": "not_assessed",
+      "matches": [
+        {
+          "code": "p_4528048",
+          "date": "2026-10-06",
+          "reason": "",
+          "source": "HAS publications",
+          "title": "PYRUKYND (mitapivat) - traitement de l'anémie hémolytique associée à la drépanocytose (adultes)",
+          "url": "https://www.has-sante.fr/jcms/p_4528048/"
+        }
+      ]
+    },
+    {
+      "drug_id": "tryngolza",
+      "brand": "Tryngolza",
+      "current_status": "not_assessed",
+      "matches": [
+        {
+          "code": "p_4335978",
+          "date": "2026-08-21",
+          "reason": "",
+          "source": "HAS publications",
+          "title": "TRYNGOLZA (olezarsen) - Syndrome d’hyperchylomicronémie familiale",
+          "url": "https://www.has-sante.fr/jcms/p_4335978/"
+        }
+      ]
+    }
+  ]
 }

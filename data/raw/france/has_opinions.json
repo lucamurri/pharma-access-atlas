@@ -723,7 +723,9 @@
    "url": "https://www.has-sante.fr/jcms/p_3807407"
   },
   "matched_cis": [
-   "61458813"
+   "61200478",
+   "61458813",
+   "61673367"
   ]
  },
  "fabhalta": {
@@ -1782,7 +1784,7 @@
  "rezdiffra": {
   "first_opinion": {
    "asmr": [
-    "V"
+    "V dans l'attente de données"
    ],
    "date": "2026-04-22",
    "dossier": "CT-21584",
@@ -2264,7 +2266,21 @@
   ]
  },
  "tivdak": {
-  "matched_cis": []
+  "first_opinion": {
+   "asmr": [
+    "IV"
+   ],
+   "date": "2026-01-28",
+   "dossier": "CT-21545",
+   "reason": "Inscription (CT)",
+   "smr": [
+    "Important"
+   ],
+   "url": "https://www.has-sante.fr/jcms/p_3861008"
+  },
+  "matched_cis": [
+   "68448070"
+  ]
  },
  "trecondi": {
   "first_opinion": {
@@ -2752,7 +2768,7 @@
  "ziihera": {
   "first_opinion": {
    "asmr": [
-    "V"
+    "V dans l'attente de données"
    ],
    "date": "2026-06-03",
    "dossier": "CT-21517",

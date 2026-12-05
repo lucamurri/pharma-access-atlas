@@ -1,5 +1,5 @@
 {
-  "data_as_of": "2026-11-11",
+  "data_as_of": "2026-12-05",
   "groups": [
     {
       "group": "Identity",
@@ -49,11 +49,11 @@
       ],
       "fields": 7,
       "cells": 1477,
-      "filled": 1162,
-      "checked_none": 234,
-      "unknown": 81,
-      "pct_filled": 78.7,
-      "pct_resolved": 94.5
+      "filled": 1168,
+      "checked_none": 235,
+      "unknown": 74,
+      "pct_filled": 79.1,
+      "pct_resolved": 95.0
     },
     {
       "group": "Germany",
@@ -62,11 +62,11 @@
       ],
       "fields": 4,
       "cells": 844,
-      "filled": 753,
-      "checked_none": 88,
-      "unknown": 3,
-      "pct_filled": 89.2,
-      "pct_resolved": 99.6
+      "filled": 764,
+      "checked_none": 76,
+      "unknown": 4,
+      "pct_filled": 90.5,
+      "pct_resolved": 99.5
     },
     {
       "group": "France",
@@ -75,10 +75,10 @@
       ],
       "fields": 4,
       "cells": 844,
-      "filled": 715,
-      "checked_none": 104,
+      "filled": 719,
+      "checked_none": 100,
       "unknown": 25,
-      "pct_filled": 84.7,
+      "pct_filled": 85.2,
       "pct_resolved": 97.0
     },
     {
@@ -115,11 +115,11 @@
       ],
       "fields": 4,
       "cells": 844,
-      "filled": 744,
+      "filled": 746,
       "checked_none": 0,
-      "unknown": 100,
-      "pct_filled": 88.2,
-      "pct_resolved": 88.2
+      "unknown": 98,
+      "pct_filled": 88.4,
+      "pct_resolved": 88.4
     }
   ],
   "manual_fields": {
@@ -128,59 +128,60 @@
       "unknown": 2
     },
     "it_gu_date": {
-      "filled": 162,
+      "filled": 163,
       "not_reimbursed_as_of": 39,
-      "unknown": 10
+      "unknown": 9
     },
     "it_reimbursement_class": {
       "filled": 201,
-      "unknown": 10
+      "unknown": 9,
+      "not_reimbursed_as_of": 1
     },
     "it_innovative": {
+      "filled": 163,
+      "not_reimbursed_as_of": 39,
+      "unknown": 9
+    },
+    "it_dossier_date": {
+      "filled": 156,
+      "not_reimbursed_as_of": 39,
+      "unknown": 16
+    },
+    "it_cts_date": {
       "filled": 162,
       "not_reimbursed_as_of": 39,
       "unknown": 10
     },
-    "it_dossier_date": {
-      "filled": 155,
-      "not_reimbursed_as_of": 39,
-      "unknown": 17
-    },
-    "it_cts_date": {
-      "filled": 161,
-      "not_reimbursed_as_of": 39,
-      "unknown": 11
-    },
     "it_price_opinion_date": {
-      "filled": 161,
+      "filled": 162,
       "not_reimbursed_as_of": 39,
-      "unknown": 11
+      "unknown": 10
     },
     "it_board_date": {
-      "filled": 160,
+      "filled": 161,
       "not_reimbursed_as_of": 39,
-      "unknown": 12
+      "unknown": 11
     },
     "de_gba_decision_date": {
-      "filled": 189,
-      "not_reimbursed_as_of": 6,
-      "not_assessed": 16
+      "filled": 192,
+      "not_reimbursed_as_of": 4,
+      "not_assessed": 15
     },
     "de_gba_rating_best": {
-      "filled": 186,
-      "not_reimbursed_as_of": 6,
-      "not_assessed": 16,
-      "unknown": 3
+      "filled": 188,
+      "not_reimbursed_as_of": 4,
+      "not_assessed": 15,
+      "unknown": 4
     },
     "de_gba_any_no_added_benefit": {
-      "filled": 189,
-      "not_reimbursed_as_of": 6,
-      "not_assessed": 16
+      "filled": 192,
+      "not_reimbursed_as_of": 4,
+      "not_assessed": 15
     },
     "de_gba_orphan_route": {
-      "filled": 189,
-      "not_reimbursed_as_of": 6,
-      "not_assessed": 16
+      "filled": 192,
+      "not_reimbursed_as_of": 4,
+      "not_assessed": 15
     },
     "en_nice_decision": {
       "filled": 180,
